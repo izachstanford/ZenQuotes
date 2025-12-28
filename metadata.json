@@ -1,0 +1,5 @@
+{
+  "name": "ZenQuotes",
+  "description": "A high-fidelity quote exploration app with real-time syncing from Google Sheets, featuring multiple card layouts, category filtering, and smart search.",
+  "requestFramePermissions": []
+}
